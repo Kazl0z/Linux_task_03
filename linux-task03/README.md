@@ -38,17 +38,17 @@ linux-task-03-forensic-log-analysis/
 7. Review the checklist, then commit and push the repository to GitHub.
 
 ## Completion checklist
-- [ ] Created `forensic01` with a home directory and Bash shell.
-- [ ] Added `forensic01` to the sudo group and set its password.
-- [ ] Logged in as `forensic01`.
-- [ ] Created `/home/forensic01/logs/sys_events.log` with at least 20 mock lines.
-- [ ] Used `grep` to find `ERROR` and `root`/`user01` entries.
-- [ ] Piped grep results to `less` and saved ERROR results to `error_report.txt`.
-- [ ] Displayed the first five, last five, and all log lines.
-- [ ] Created `confidential.txt` with owner-only read/write permissions.
-- [ ] Changed its owner to `root` and recorded the access behaviour.
-- [ ] Created `guest1` and `guest2`, added `guest1` to sudo, and removed `guest2` with its home directory.
-- [ ] Completed explanations and findings report.
-- [ ] Added `commands_used.txt` and screenshots.
+- [.] Created `forensic01` with a home directory and Bash shell.
+- [.] Added `forensic01` to the sudo group and set its password.
+- [.] Logged in as `forensic01`.
+- [.] Created `/home/forensic01/logs/sys_events.log` with at least 20 mock lines.
+- [.] Used `grep` to find `ERROR` and `root`/`user01` entries.
+- [.] Piped grep results to `less` and saved ERROR results to `error_report.txt`.
+- [.] Displayed the first five, last five, and all log lines.
+- [.] Created `confidential.txt` with owner-only read/write permissions.
+- [.] Changed its owner to `root` and recorded the access behaviour.
+- [.] Created `guest1` and `guest2`, added `guest1` to sudo, and removed `guest2` with its home directory.
+- [.] Completed explanations and findings report.
+- [.] Added `commands_used.txt` and screenshots.
 
 Do not invent scan or command results. If a command fails, document the error and investigate it.
