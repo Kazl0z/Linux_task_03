@@ -1,0 +1,8 @@
+.
+├── commands-used.txt
+├── confidential.txt
+├── reports.txt
+├── sys-events.logs
+└── tree.txt
+
+1 directory, 5 files

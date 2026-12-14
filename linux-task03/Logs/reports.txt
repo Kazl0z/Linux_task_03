@@ -1,0 +1,9 @@
+2026-12-14 08:01:12 INFO  [auth] User user01 successfully logged in from 192.168.1.105.
+2026-12-14 08:05:01 INFO  [auth] User root accessed the system console.
+2026-12-14 08:05:45 WARNING [security] Multiple failed login attempts detected for user01.
+2026-12-14 08:08:02 INFO  [auth] User user01 logged out successfully.
+2026-12-14 08:11:20 INFO  [auth] User root successfully authenticated.
+2026-12-14 08:12:05 WARNING [security] Unusual login time detected for user01.
+2026-12-14 08:17:05 INFO  [auth] User user01 accessed the dashboard.
+2026-12-14 08:20:30 WARNING [auth] Root account login attempted from an unfamiliar IP.
+2026-12-14 08:23:40 INFO  [auth] User root logged out successfully.

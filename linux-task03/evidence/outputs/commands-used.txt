@@ -1,0 +1,54 @@
+    1  pwd
+    2  cd ~
+    3  ls
+    4  pwd
+    5  mkdir logs
+    6  cd logs
+    7  nano sys-events.logs
+    8  grep -i 'error' sys-events.logs
+    9  grep -i 'root|user01' sys-events.logs
+   10  egrep -i 'root|user01' sys-events.logs
+   11  egrep -i 'root|user01' sys-events.logs | less
+   12  egrep -i 'root|user01' sys-events.logs > reports.txt
+   13  ls
+   14  cat reports.txt
+   15  cat reports.txt | head -5
+   16  cat reports.txt | tail -5
+   17  ls
+   18  touch confidential.txt
+   19  ls -l
+   20  chmod 600 confidential.txt
+   21  ls -l
+   22  chown root confidential.txt
+   23  sudo chown root confidential.txt
+   24  ls -l
+   25  nano confidential.txt
+    1  pwd
+    2  cd ~
+    3  ls
+    4  pwd
+    5  mkdir logs
+    6  cd logs
+    7  nano sys-events.logs
+    8  grep -i 'error' sys-events.logs
+    9  grep -i 'root|user01' sys-events.logs
+   10  egrep -i 'root|user01' sys-events.logs
+   11  egrep -i 'root|user01' sys-events.logs | less
+   12  egrep -i 'root|user01' sys-events.logs > reports.txt
+   13  ls
+   14  cat reports.txt
+   15  cat reports.txt | head -5
+   16  cat reports.txt | tail -5
+   17  ls
+   18  touch confidential.txt
+   19  ls -l
+   20  chmod 600 confidential.txt
+   21  ls -l
+   22  chown root confidential.txt
+   23  sudo chown root confidential.txt
+   24  ls -l
+   25  nano confidential.txt
+   26  history > commands-used.txt
+   27  history
+   28  cd /home/forensic01/logs
+   29  ls
